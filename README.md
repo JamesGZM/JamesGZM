@@ -15,7 +15,7 @@
 | **[Resonote](https://github.com/JamesGZM/Resonote)** | 在同一套体验里听在线、本地与云盘音乐，专注发现与聆听。 | Kotlin · Jetpack Compose · Media3 |
 | **[TidyDesk · 整洁桌面](https://github.com/JamesGZM/TidyDesk)** | 整理桌面文件、调整任务栏，让 Windows 桌面更顺手。*实验阶段* | C++ · Windows 原生开发 |
 | **[Flutter Share Bridge](https://github.com/JamesGZM/flutter_share_bridge)** | 将微信、QQ 和 QQ 空间分享拆成按需接入的 Flutter 插件。 | Dart · 原生平台桥接 |
-| **[ytdlp-cookies-export](https://github.com/JamesGZM/ytdlp-cookies-export)** | 用图形界面导出 yt-dlp 所需的浏览器 Cookie。 | Python · yt-dlp · PyInstaller |
+| **[DesignScale](https://github.com/JamesGZM/DesignScale)** | 按设计稿基准宽度换算尺寸，让 SwiftUI / UIKit 布局适配不同容器。 | Swift · SwiftUI · UIKit |
 
 <details>
 <summary><b>看看 Resonote 的样子</b></summary>
