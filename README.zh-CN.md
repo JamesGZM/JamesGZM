@@ -16,9 +16,9 @@
 
 | 项目 | 当初怎么开始的 | 用到的技术 |
 | :--- | :--- | :--- |
-| **[盘桥 · DiskBridge](https://github.com/JamesGZM/DiskBridge)** | 受不了 Mac 内置硬盘天天告急——通过外置盘 APFS 稀疏镜像迁移庞大应用数据，应用本体留在原地。 | Swift · SwiftUI · AppKit |
-| **[MiBand Agent Buddy](https://github.com/JamesGZM/miband-agent-buddy)** | 懒得老切窗口盯 AI 打工——把小米手环 9 放键盘旁边，看 AI 任务状态、动态 Buddy 和电脑资源用量。 | Rust · Tauri · JS · Python |
 | **[Machine Party 模组管理器](https://github.com/JamesGZM/machine-party-mod-manager)** · [官网](https://mpmodmanager.ailaogong.men/) | 面向《Machine Party》的社区桌面模组管理器，带精选目录、校验备份、镜像同步和签名更新。 | Rust · Tauri · JS · Cloudflare |
+| **[MiBand Agent Buddy](https://github.com/JamesGZM/miband-agent-buddy)** | 懒得老切窗口盯 AI 打工——把小米手环 9 放键盘旁边，看 AI 任务状态、动态 Buddy 和电脑资源用量。 | Rust · Tauri · JS · Python |
+| **[盘桥 · DiskBridge](https://github.com/JamesGZM/DiskBridge)** | 受不了 Mac 内置硬盘天天告急——通过外置盘 APFS 稀疏镜像迁移庞大应用数据，应用本体留在原地。 | Swift · SwiftUI · AppKit |
 | **[antigravity-delegate](https://github.com/JamesGZM/antigravity-delegate)** | 在 Antigravity 里把独立子任务丢给 OpenAI Codex 或 OpenCode 2.x 跑，带 worktree 隔离、Diff 和侧边栏 UI。 | TypeScript · MCP App · UI |
 | **[MPM Core](https://github.com/JamesGZM/mpm-core)** | 面向《Machine Party》（Godot 4.5）的 MIT 共享运行库与零依赖模组开发 SDK。 | GDScript · Godot 4 · Node |
 | **[Resonote](https://github.com/JamesGZM/Resonote)** | 单纯想要个没广告的 Android 音乐 App，把在线、本地和个人云盘放进同一条播放队列。 | Kotlin · Jetpack Compose · Media3 |
@@ -28,11 +28,11 @@
 <table>
   <tr>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/JamesGZM/DiskBridge">
-        <img src="https://raw.githubusercontent.com/JamesGZM/DiskBridge/main/docs/images/hero.png" width="100%" alt="盘桥 DiskBridge — macOS 原生应用数据迁移工具">
+      <a href="https://github.com/JamesGZM/machine-party-mod-manager">
+        <img src="https://raw.githubusercontent.com/JamesGZM/machine-party-mod-manager/main/docs/images/screenshot-catalog.zh-CN.png" width="100%" alt="Machine Party 模组管理器 — 模组目录界面">
       </a>
       <br>
-      <sub><a href="https://github.com/JamesGZM/DiskBridge"><b>盘桥 · DiskBridge</b></a> · macOS 外置存储迁移</sub>
+      <sub><a href="https://github.com/JamesGZM/machine-party-mod-manager"><b>Machine Party 模组管理器</b></a> · 模组目录</sub>
     </td>
     <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/JamesGZM/miband-agent-buddy">
@@ -45,11 +45,11 @@
       <sub><a href="https://github.com/JamesGZM/miband-agent-buddy"><b>MiBand Agent Buddy</b></a> · 桌面 AI 状态副屏</sub>
     </td>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/JamesGZM/machine-party-mod-manager">
-        <img src="https://raw.githubusercontent.com/JamesGZM/machine-party-mod-manager/main/docs/images/screenshot-catalog.zh-CN.png" width="100%" alt="Machine Party 模组管理器 — 模组目录界面">
+      <a href="https://github.com/JamesGZM/DiskBridge">
+        <img src="https://raw.githubusercontent.com/JamesGZM/DiskBridge/main/docs/images/hero.png" width="100%" alt="盘桥 DiskBridge — macOS 原生应用数据迁移工具">
       </a>
       <br>
-      <sub><a href="https://github.com/JamesGZM/machine-party-mod-manager"><b>Machine Party 模组管理器</b></a> · 模组目录</sub>
+      <sub><a href="https://github.com/JamesGZM/DiskBridge"><b>盘桥 · DiskBridge</b></a> · macOS 外置存储迁移</sub>
     </td>
   </tr>
 </table>

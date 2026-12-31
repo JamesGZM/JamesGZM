@@ -16,9 +16,9 @@ Carbon-based tinkerer poking at small silicon models, coding agents, and whateve
 
 | Project | What started it | Stack |
 | :--- | :--- | :--- |
-| **[DiskBridge · 盘桥](https://github.com/JamesGZM/DiskBridge)** | Mac internal SSD kept screaming—offloads bulky app data onto external APFS sparse images while apps stay put. | Swift · SwiftUI · AppKit |
-| **[MiBand Agent Buddy](https://github.com/JamesGZM/miband-agent-buddy)** | Tired of alt-tabbing to babysit AI agents—turns a Xiaomi Smart Band 9 into a tiny desk status display. | Rust · Tauri · JS · Python |
 | **[Machine Party Mod Manager](https://github.com/JamesGZM/machine-party-mod-manager)** · [Site](https://mpmodmanager.ailaogong.men/) | Community desktop mod manager for *Machine Party* with a curated catalog, backups, mirror sync, and signed updates. | Rust · Tauri · JS · Cloudflare |
+| **[MiBand Agent Buddy](https://github.com/JamesGZM/miband-agent-buddy)** | Tired of alt-tabbing to babysit AI agents—turns a Xiaomi Smart Band 9 into a tiny desk status display. | Rust · Tauri · JS · Python |
+| **[DiskBridge · 盘桥](https://github.com/JamesGZM/DiskBridge)** | Mac internal SSD kept screaming—offloads bulky app data onto external APFS sparse images while apps stay put. | Swift · SwiftUI · AppKit |
 | **[antigravity-delegate](https://github.com/JamesGZM/antigravity-delegate)** | Hands off bounded tasks from Antigravity to OpenAI Codex or OpenCode 2.x with worktree diffs and a live side-pane UI. | TypeScript · MCP App · UI |
 | **[MPM Core](https://github.com/JamesGZM/mpm-core)** | MIT shared runtime library and zero-dependency mod dev SDK for *Machine Party* (Godot 4.5). | GDScript · Godot 4 · Node |
 | **[Resonote](https://github.com/JamesGZM/Resonote)** | Just wanted an ad-free Android music player that puts online, local, and cloud tracks in one queue. | Kotlin · Jetpack Compose · Media3 |
@@ -28,11 +28,11 @@ Carbon-based tinkerer poking at small silicon models, coding agents, and whateve
 <table>
   <tr>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/JamesGZM/DiskBridge">
-        <img src="https://raw.githubusercontent.com/JamesGZM/DiskBridge/main/docs/images/hero.png" width="100%" alt="DiskBridge — macOS native app data offload">
+      <a href="https://github.com/JamesGZM/machine-party-mod-manager">
+        <img src="https://raw.githubusercontent.com/JamesGZM/machine-party-mod-manager/main/docs/images/screenshot-catalog.png" width="100%" alt="Machine Party Mod Manager — Curated mod catalog">
       </a>
       <br>
-      <sub><a href="https://github.com/JamesGZM/DiskBridge"><b>DiskBridge</b></a> · macOS external SSD offload</sub>
+      <sub><a href="https://github.com/JamesGZM/machine-party-mod-manager"><b>Machine Party Mod Manager</b></a> · Mod catalog</sub>
     </td>
     <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/JamesGZM/miband-agent-buddy">
@@ -45,11 +45,11 @@ Carbon-based tinkerer poking at small silicon models, coding agents, and whateve
       <sub><a href="https://github.com/JamesGZM/miband-agent-buddy"><b>MiBand Agent Buddy</b></a> · Desk display for AI</sub>
     </td>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/JamesGZM/machine-party-mod-manager">
-        <img src="https://raw.githubusercontent.com/JamesGZM/machine-party-mod-manager/main/docs/images/screenshot-catalog.png" width="100%" alt="Machine Party Mod Manager — Curated mod catalog">
+      <a href="https://github.com/JamesGZM/DiskBridge">
+        <img src="https://raw.githubusercontent.com/JamesGZM/DiskBridge/main/docs/images/hero.png" width="100%" alt="DiskBridge — macOS native app data offload">
       </a>
       <br>
-      <sub><a href="https://github.com/JamesGZM/machine-party-mod-manager"><b>Machine Party Mod Manager</b></a> · Mod catalog</sub>
+      <sub><a href="https://github.com/JamesGZM/DiskBridge"><b>DiskBridge</b></a> · macOS external SSD offload</sub>
     </td>
   </tr>
 </table>
