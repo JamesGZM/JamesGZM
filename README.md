@@ -1,47 +1,72 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="JamesGZM · 一脸懵逼 — 把日常的小麻烦，做成顺手的工具。" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-light.svg" width="100%" alt="JamesGZM — Poking at silicon helpers and patching my Mac, band, and games.">
+  </picture>
 </p>
 
-### 你好，我是 JamesGZM，也叫「一脸懵逼」。
-
-遇到问题，拆开看看；有了想法，动手做出来。
-
-我主要做 **Android / iOS / Flutter 开发**，也写 Windows 桌面工具和 Python 自动化。喜欢音视频、原生交互，以及那些能让日常操作少绕一点路的小工具。从播放队列到分享回调，从桌面收纳到批处理脚本，关心功能怎样真正用起来。
-
-### 做出来的一些东西
-
-| 项目 | 想解决的事 | 使用的技术 |
-| :--- | :--- | :--- |
-| **[Resonote](https://github.com/JamesGZM/Resonote)** | 在同一套体验里听在线、本地与云盘音乐，专注发现与聆听。 | Kotlin · Jetpack Compose · Media3 |
-| **[TidyDesk · 整洁桌面](https://github.com/JamesGZM/TidyDesk)** | 整理桌面文件、调整任务栏，让 Windows 桌面更顺手。*实验阶段* | C++ · Windows 原生开发 |
-| **[Flutter Share Bridge](https://github.com/JamesGZM/flutter_share_bridge)** | 将微信、QQ 和 QQ 空间分享拆成按需接入的 Flutter 插件。 | Dart · 原生平台桥接 |
-| **[DesignScale](https://github.com/JamesGZM/DesignScale)** | 按设计稿基准宽度换算尺寸，让 SwiftUI / UIKit 布局适配不同容器。 | Swift · SwiftUI · UIKit |
-
-<details>
-<summary><b>看看 Resonote 的样子</b></summary>
-<br />
 <p align="center">
-  <a href="https://github.com/JamesGZM/Resonote"><img src="https://raw.githubusercontent.com/JamesGZM/Resonote/main/assets/%E9%A6%96%E9%A1%B5.jpg" width="30%" alt="Resonote 首页：音乐推荐与歌单" /></a>
-  &nbsp;
-  <a href="https://github.com/JamesGZM/Resonote"><img src="https://raw.githubusercontent.com/JamesGZM/Resonote/main/assets/%E6%92%AD%E6%94%BE%E8%AF%A6%E6%83%85-%E5%B0%81%E9%9D%A2.jpg" width="30%" alt="Resonote 播放器：专辑封面与播放控制" /></a>
-  &nbsp;
-  <a href="https://github.com/JamesGZM/Resonote"><img src="https://raw.githubusercontent.com/JamesGZM/Resonote/main/assets/%E6%92%AD%E6%94%BE%E8%AF%A6%E6%83%85-%E6%AD%8C%E8%AF%8D.jpg" width="30%" alt="Resonote 歌词页" /></a>
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
-</details>
 
-### 我的工具箱
+Carbon-based tinkerer poking at small silicon models, coding agents, and whatever keeps bugging me on my desk. Most repos here started as a lazy weekend patch—freeing up a choking Mac SSD, checking AI progress on a cheap smart band, or wrangling game mods—and somehow escaped into actual installers.
 
-- **移动端** — Kotlin / Java、Jetpack Compose、Media3；Swift、SwiftUI、TCA。
-- **跨平台** — Dart / Flutter、Riverpod / BLoC，以及 Android / iOS / HarmonyOS 插件适配。
-- **服务与自动化** — Python、FastAPI、SQLAlchemy、Celery、Redis。
-- **桌面与探索** — C++ / Windows；AI 音视频应用、Flutter / Flame 游戏开发。
+### Recent Tinkering
 
-### 最近在折腾
+| Project | What started it | Stack |
+| :--- | :--- | :--- |
+| **[DiskBridge · 盘桥](https://github.com/JamesGZM/DiskBridge)** | Mac internal SSD kept screaming—offloads bulky app data onto external APFS sparse images while apps stay put. | Swift · SwiftUI · AppKit |
+| **[MiBand Agent Buddy](https://github.com/JamesGZM/miband-agent-buddy)** | Tired of alt-tabbing to babysit AI agents—turns a Xiaomi Smart Band 9 into a tiny desk status display. | Rust · Tauri · JS · Python |
+| **[Machine Party Mod Manager](https://github.com/JamesGZM/machine-party-mod-manager)** · [Site](https://mpmodmanager.ailaogong.men/) | Community desktop mod manager for *Machine Party* with a curated catalog, backups, mirror sync, and signed updates. | Rust · Tauri · JS · Cloudflare |
+| **[antigravity-delegate](https://github.com/JamesGZM/antigravity-delegate)** | Hands off bounded tasks from Antigravity to OpenAI Codex or OpenCode 2.x with worktree diffs and a live side-pane UI. | TypeScript · MCP App · UI |
+| **[MPM Core](https://github.com/JamesGZM/mpm-core)** | MIT shared runtime library and zero-dependency mod dev SDK for *Machine Party* (Godot 4.5). | GDScript · Godot 4 · Node |
+| **[Resonote](https://github.com/JamesGZM/Resonote)** | Just wanted an ad-free Android music player that puts online, local, and cloud tracks in one queue. | Kotlin · Jetpack Compose · Media3 |
 
-把音乐播放体验打磨得更连贯，让跨平台分享少踩些坑，也试着把 AI 能力和自动化放进实际工作流里。偶尔换个方向，用 Flame 做点游戏。
+### Quick Peek
 
-如果你也在做这些，欢迎到对应仓库的 Issues 交流。遇到具体问题、想到一个小功能，都可以聊聊。
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/JamesGZM/DiskBridge">
+        <img src="https://raw.githubusercontent.com/JamesGZM/DiskBridge/main/docs/images/hero.png" width="100%" alt="DiskBridge — macOS native app data offload">
+      </a>
+      <br>
+      <sub><a href="https://github.com/JamesGZM/DiskBridge"><b>DiskBridge</b></a> · macOS external SSD offload</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/JamesGZM/miband-agent-buddy">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JamesGZM/miband-agent-buddy/main/docs/images/hero.png">
+          <img src="https://raw.githubusercontent.com/JamesGZM/miband-agent-buddy/main/docs/images/hero.gif" width="100%" alt="MiBand Agent Buddy — AI status display on Xiaomi Smart Band 9">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/JamesGZM/miband-agent-buddy"><b>MiBand Agent Buddy</b></a> · Desk display for AI</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/JamesGZM/machine-party-mod-manager">
+        <img src="https://raw.githubusercontent.com/JamesGZM/machine-party-mod-manager/main/docs/images/screenshot-catalog.png" width="100%" alt="Machine Party Mod Manager — Curated mod catalog">
+      </a>
+      <br>
+      <sub><a href="https://github.com/JamesGZM/machine-party-mod-manager"><b>Machine Party Mod Manager</b></a> · Mod catalog</sub>
+    </td>
+  </tr>
+</table>
+
+### Smaller Bits
+
+- **[TidyDesk](https://github.com/JamesGZM/TidyDesk)** — Lightweight native C++ Windows desktop organizer and taskbar utility *(experimental)*.
+- **[DesignScale](https://github.com/JamesGZM/DesignScale)** — Zero-dependency Swift library for container-based design-width scaling in SwiftUI and UIKit.
+- **[Flutter Share Bridge](https://github.com/JamesGZM/flutter_share_bridge)** — Modular Flutter social sharing plugin set for WeChat, QQ, and QZone across Android, iOS, and HarmonyOS.
+
+### Usually Reached For
+
+- **Desktop & Systems** — Swift (SwiftUI, AppKit, APFS / DiskArbitration), Rust & Tauri, C++ (Windows)
+- **AI & Glue** — TypeScript, MCP Apps & UI, multi-agent setups (Codex / OpenCode), Python
+- **Mobile** — Kotlin (Jetpack Compose, Media3), Swift (SwiftUI / UIKit), Dart & Flutter (Android / iOS / HarmonyOS)
+- **Modding & Web Bits** — Godot 4 / GDScript, Node.js scripts, Cloudflare Workers
 
 ---
 
-<sub>保持好奇，继续动手。 / Stay curious. Keep building.</sub>
+If one of these saves you five minutes—or breaks in a funny way—feel free to open an issue in that repo.
